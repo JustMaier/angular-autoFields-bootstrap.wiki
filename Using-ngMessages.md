@@ -1,5 +1,3 @@
-# Using ngMessages
-
 ngMessages is a good replacement for the validation popovers rolled into `autofields-bootstrap` Thanks to [@scottnath](https://github.com/JustMaier/angular-autoFields-bootstrap/issues/30#issuecomment-71086416) we have a great example of how to add this to your `autofields` instance.
 
 ```javascript
